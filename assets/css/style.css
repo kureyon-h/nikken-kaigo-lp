@@ -95,3 +95,5 @@
 @media(max-width:767px){.briefing-date{font-size:26px}}
 /* スマホの下の固定帯「見学・説明会・応募」をやめる（見切れるため・2026-12-03 オーナー指示）。応募は上のメニューと「08 見学・応募」から */
 @media(max-width:767px){.mobile-entry{display:none}.motion-toggle{bottom:16px}footer{padding-bottom:60px}}
+/* スマホ: 丸い「見学・応募はこちら」の文字が丸からはみ出さないように（2026-12-03） */
+@media(max-width:767px){.round-entry{width:172px;height:172px;font-size:13px;letter-spacing:.04em;line-height:1.6}.round-entry .eyebrow{margin-top:8px}}
