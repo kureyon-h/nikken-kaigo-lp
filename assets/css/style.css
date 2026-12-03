@@ -97,3 +97,77 @@
 @media(max-width:767px){.mobile-entry{display:none}.motion-toggle{bottom:16px}footer{padding-bottom:60px}}
 /* スマホ: 丸い「見学・応募はこちら」の文字が丸からはみ出さないように（2026-12-03） */
 @media(max-width:767px){.round-entry{width:172px;height:172px;font-size:13px;letter-spacing:.04em;line-height:1.6}.round-entry .eyebrow{margin-top:8px}}
+/* ===== 施設のご案内（05〜09・2026-12-03 追加）。今の色・書体・角の丸みに合わせる ===== */
+.fc-intro{display:grid;grid-template-columns:40% 1fr;gap:8%;align-items:center;border-top:1px solid var(--line)}
+.fc-intro h2{margin:24px 0}
+.fc-lead{font-family:var(--serif);font-size:20px;line-height:1.9;margin-bottom:18px}
+.fc-facts{margin:32px 0 0;display:grid;gap:0;font-size:14px}
+.fc-facts>div{display:grid;grid-template-columns:6em 1fr;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;align-items:baseline}
+.fc-facts dt{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+.fc-facts dd small{display:block;font-size:12px;color:var(--muted)}
+.fc-photo{margin:0}
+.fc-photo picture{display:block;overflow:hidden;border-radius:90px 0 90px 0;aspect-ratio:1.42}
+.fc-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.fc-photo .note{padding:12px 4px}
+.fc-care{background:#e7eae0}
+.fc-care-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.fc-card{background:var(--paper);padding:36px 40px;border-radius:0 40px 0 40px}
+.fc-card h3{font-size:20px;margin-bottom:16px}
+.fc-list{list-style:none;padding:0;margin:0;font-size:15px}
+.fc-list li{border-bottom:1px solid var(--line);padding:10px 0 10px 1.6em;position:relative}
+.fc-list li:before{content:"";position:absolute;left:2px;top:1.15em;width:.62em;height:.62em;border:1px solid var(--sage);border-radius:50%}
+.fc-care-note{margin-top:24px}
+.fc-floor{border-top:1px solid var(--line)}
+.fc-plans{display:grid;gap:48px}
+.fc-plans figure{margin:0}
+.fc-plans a{display:block;background:#fff;border:1px solid var(--line);border-radius:24px 0 24px 0;padding:16px;cursor:zoom-in}
+.fc-plans img{width:100%;height:auto;display:block}
+.fc-plans figcaption{font-size:14px;margin-top:14px;line-height:1.9}
+.fc-plans figcaption b{font-family:var(--serif);font-size:22px;font-weight:400;margin-right:14px;vertical-align:-2px}
+.fc-floor>.note{margin-top:20px}
+.fc-price{background:#edf0e7}
+.fc-price-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:7%;align-items:start}
+.fc-base{border:1px solid #a5ad98;border-radius:24px 0 24px 0;padding:26px 30px;margin-bottom:28px;background:var(--paper)}
+.fc-base-label{font-size:13px;color:var(--muted)}
+.fc-base-num{font-size:16px;display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.fc-base-num span{font-size:14px}
+.fc-base-num b{font-family:var(--serif);font-weight:400;font-size:52px;line-height:1.3;letter-spacing:.02em}
+.fc-base-num small{font-size:13px;color:var(--muted);width:100%}
+.fc-table{border-collapse:collapse;width:100%;font-size:14px;margin-bottom:22px}
+.fc-table caption{text-align:left;font-size:15px;padding-bottom:10px}
+.fc-table caption span{display:block;font-size:12px;color:var(--muted)}
+.fc-table th,.fc-table td{border-bottom:1px solid #cfd4c6;padding:13px 4px;font-weight:400;text-align:left}
+.fc-table td{text-align:right;white-space:nowrap}
+.fc-table th small{display:block;font-size:11px;color:var(--muted)}
+.fc-model thead th{font-size:12px;color:var(--muted);text-align:right;letter-spacing:.06em}
+.fc-model tfoot th,.fc-model tfoot td{border-bottom:0;border-top:1px solid var(--ink);padding-top:16px;font-size:16px}
+.fc-model tfoot td{font-family:var(--serif);font-size:20px}
+.fc-notes{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:4px}
+.fc-contact{display:grid;grid-template-columns:1fr 1fr;gap:14%;border-top:1px solid var(--line)}
+.fc-contact h2{margin:25px 0}
+.fc-contact-box{border:1px solid #a5ad98;padding:32px;border-radius:24px 0 24px 0}
+.fc-tel{display:flex;align-items:baseline;gap:14px;font-family:var(--serif);font-size:38px;line-height:1.4;margin:8px 0 2px;text-decoration:none;color:var(--ink)}
+.fc-tel span{font-family:var(--sans);font-size:12px;letter-spacing:.2em;color:var(--muted)}
+.fc-contact-box .fc-facts{margin-top:20px}
+@media(max-width:767px){
+  .fc-intro,.fc-contact{display:block}
+  .fc-photo{margin-top:36px}
+  .fc-photo picture{border-radius:60px 0 60px 0}
+  .fc-lead{font-size:18px}
+  .fc-care-grid,.fc-price-grid{grid-template-columns:1fr;gap:24px}
+  .fc-card{padding:26px 22px}
+  .fc-plans{gap:36px}
+  .fc-plans a{padding:8px;border-radius:16px 0 16px 0}
+  .fc-plans figcaption{font-size:13px}
+  .fc-base{padding:22px}
+  .fc-base-num b{font-size:44px}
+  .fc-table{font-size:13px}
+  .fc-model th{width:46%}
+  .fc-model td{font-size:13px;padding-inline:2px}
+  .fc-model tfoot td{font-size:16px}
+  .fc-contact-box{margin-top:32px;padding:24px}
+  .fc-tel{font-size:30px}
+}
+.fc-title span{display:block;white-space:nowrap}
+.fc-intro .fc-title{font-size:clamp(28px,2.9vw,42px)}
+@media(max-width:767px){.fc-intro .fc-title{font-size:30px}.fc-model{font-size:12.5px}.fc-model th{width:40%;padding-right:6px}.fc-model td{font-size:12.5px}.fc-model tfoot th{font-size:14px}.fc-model tfoot td{font-size:15px;white-space:nowrap}}
