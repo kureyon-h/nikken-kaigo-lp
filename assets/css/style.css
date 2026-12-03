@@ -93,3 +93,5 @@
 .briefing-note{margin-top:14px;font-size:12px;line-height:1.9;color:var(--muted)}
 .briefing+.text-link{margin-top:24px}
 @media(max-width:767px){.briefing-date{font-size:26px}}
+/* スマホの下の固定帯「見学・説明会・応募」をやめる（見切れるため・2026-12-03 オーナー指示）。応募は上のメニューと「08 見学・応募」から */
+@media(max-width:767px){.mobile-entry{display:none}.motion-toggle{bottom:16px}footer{padding-bottom:60px}}
