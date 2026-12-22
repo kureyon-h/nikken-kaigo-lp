@@ -237,3 +237,4 @@
 .fc-beauty .fc-card{background:#edf0e7}
 @media(min-width:768px){.fc-policies{grid-template-columns:18em 1fr}}
 .fc-workplace p+.fc-pledges{margin-top:24px}
+.fc-workplace p+.fc-details{border-top:1px solid var(--sage);margin-top:20px}
